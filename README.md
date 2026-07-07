@@ -6,6 +6,8 @@ Na época surgiram críticas sobre essa proposta de regionalização, visto que 
 
 Em 08.06.2021 o PL foi aprovado, sendo convertido em [Lei Estadual nº 17.383 de 05.07.2021](https://www.al.sp.gov.br/repositorio/legislacao/lei/2021/lei-17383-05.07.2021.html).
 
+
+
 <br>
 
 ---
